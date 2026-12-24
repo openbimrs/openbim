@@ -23,6 +23,7 @@ references/*
 
 # Canonical package repositories are independent nested checkouts, not
 # submodules or parent-workspace members. Keep local clones in these paths.
+/packages/archicad/
 /packages/bcf/
 /packages/bsdd/
 /packages/cde/
